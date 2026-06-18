@@ -1,0 +1,6 @@
+{
+  "name": "Fire",
+  "description": "Tactical real-time top-down 2D Battle Royale game with intense gunplay, looting, safe zone shrinking, and rank statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
